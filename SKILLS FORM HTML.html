@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Skills Form</title>
+  <style>
+    body{font-family:Segoe UI,Tahoma,Arial;margin:2rem}
+    label{display:block;margin:0.5rem 0}
+    .row{margin-bottom:1rem}
+    #output{margin-top:1rem;padding:0.75rem;border:1px solid #ddd;background:#f9f9f9}
+  </style>
+</head>
+<body>
+  <h1>Skills Form</h1>
+  <form id="skillsForm">
+    <div class="row">
+      <label>Name: <input type="text" name="name" id="name" required></label>
+    </div>
+    <div class="row">
+      <label>Age: <input type="number" name="age" id="age" min="0" required></label>
+    </div>
+    <div class="row">
+      <span>Skills:</span>
+      <label><input type="checkbox" name="skill" value="JavaScript" id="js"> JavaScript</label>
+    </div>
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="output" aria-live="polite"></div>
+
+  <script src="skills.js"></script>
+</body>
+</html>
